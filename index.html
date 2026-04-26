@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Channel Join</title>
+    <style>
+        /* پروفیشنل گریڈینٹ بیک گراؤنڈ */
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(135deg, #128C7E 0%, #25D366 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        /* شیشے جیسا سفید کارڈ (Glassmorphism) */
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            max-width: 420px;
+            width: 85%;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .logo-circle {
+            width: 80px;
+            height: 80px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 20px;
+            box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+        }
+
+        h2 { 
+            color: #075e54; 
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+
+        p { 
+            color: #666; 
+            line-height: 1.6;
+            margin-bottom: 30px;
+            font-size: 16px;
+        }
+
+        /* اسٹائلش بٹن */
+        .btn {
+            background: #25D366;
+            color: white;
+            padding: 16px 32px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 18px;
+            display: block;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #128C7E;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(18, 140, 126, 0.5);
+        }
+
+        /* لوڈنگ اینیمیشن */
+        .loader-bar {
+            width: 100%;
+            height: 4px;
+            background: #e0e0e0;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            overflow: hidden;
+        }
+
+        .progress {
+            width: 0%;
+            height: 100%;
+            background: #128C7E;
+            animation: load 3s linear forwards;
+        }
+
+        @keyframes load {
+            0% { width: 0%; }
+            100% { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="logo-circle">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.522-2.961-2.638-.086-.117-.718-.955-.718-1.818 0-.863.453-1.287.614-1.454.161-.166.35-.209.466-.209.117 0 .234.001.336.005.107.004.252-.041.396.306.144.347.495 1.205.538 1.293.044.088.073.19.014.306-.058.117-.087.19-.174.292-.087.102-.183.228-.261.306-.088.087-.179.183-.077.36.102.177.452.744.969 1.204.666.593 1.23.777 1.405.864.175.087.277.073.38-.044.102-.117.438-.511.554-.686.117-.175.234-.146.395-.087.16.058 1.021.481 1.196.568.175.087.292.131.336.204.044.073.044.423-.1.828z"/>
+            <path d="M12 2C6.477 2 2 6.477 2 12c0 1.891.524 3.662 1.435 5.176L2 22l4.957-1.3c1.465.798 3.153 1.3 4.957 1.3 5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18c-1.576 0-3.051-.43-4.312-1.174l-.31-.183-3.204.84.853-3.118-.201-.32A7.94 7.94 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/>
+        </svg>
+    </div>
+    <div class="loader-bar">
+        <div class="progress"></div>
+    </div>
+    <h2>تھوڑا انتظار کریں</h2>
+    <p>ہم آپ کو واٹس ایپ چینل پر لے جا رہے ہیں۔ اگر ری ڈائریکٹ نہیں ہوتا تو نیچے بٹن دبائیں۔</p>
+    
+    <a href="https://whatsapp.com/channel/0029VbAMV3I9Gv7Ta3pPZB3q" class="btn">
+        Join WhatsApp Channel
+    </a>
+</div>
+
+<script>
+    // 3 seconds auto-redirect
+    window.onload = function() {
+        setTimeout(function() {
+            window.location.href = "https://whatsapp.com/channel/0029VbAMV3I9Gv7Ta3pPZB3q";
+        }, 3000);
+    };
+</script>
+
+</body>
+</html>
